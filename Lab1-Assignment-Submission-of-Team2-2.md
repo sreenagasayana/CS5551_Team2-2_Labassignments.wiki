@@ -28,10 +28,10 @@ This Repository is created for Lab Assignment submission of Team2-2
 Installed android studio and created the hello world app and the screenshots of the same are displayed below for reference
 Source code is available in source folder
 ***Screenshot of Hello world app in amulator:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworld1.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab1.PNG)
 
 ***Screenshot of Hello world app in menu:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworld2.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab2.PNG)
 
 **Task2:Creation of Github account Repository**
 
