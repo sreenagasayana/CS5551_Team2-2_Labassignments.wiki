@@ -61,6 +61,7 @@ For invalid details during registration:
 To create local storage using HTML5 to store login/register details of users.
 
 Screenshot for the local storage creation using HTML5.
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/local%20storage%20F12.PNG)
 
 **Task2:Home Page**
 To create a Mashup page using any of the web services listed in the reference list and at least one of the service should be from knowledge services.
@@ -90,9 +91,18 @@ Created Contact page and displayed team members contact details:
 
 Used CSS3 for bringing aesthetic look for the designed page:
 
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/css%20screen%20shot.PNG)
 
 **Task5:Quality Check.**
+
 To use JSLint Tool for checking JavaScript code Quality.
+
+JSLint for App.js
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/ Lab2/Documentation/JSlint1.PNG)
+
+JSLint for Appcontroller.js:[Here](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/JSlint2.PNG)
+
+JSLint for Routing.js:[Here](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Jslint3.PNG)
 
 Team member1:
 Task1: Achieved the creation of Login and Register Pages.
@@ -106,5 +116,9 @@ Task5: Code Quality check using JSLintTool.
 https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-1
 
 **References:**
-
+https://www.w3schools.com 
+https://www.youtube.com/watch?v=M1CXN2DVxqY&t=1657s
+https://www.w3schools.com/angular/angular_routing.asp
+https://expressjs.com/en/starter/hello-world.html
+https://sweetalert.js.org/guides/
 
