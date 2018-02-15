@@ -23,50 +23,88 @@ MyGithub
 
 This Repository is created for Lab Assignment submission of Team2-2
 
-**Task1:Create Hello World App in android studio.** 
+**Task1a:To create Login and Register Pages**
 
-Installed android studio and created the hello world app and the screenshots of the same are displayed below for reference
-Source code is available in source folder
+To create Login to the application using social login by using any of the OAuth 2.0 Service from Social Networking Service Providers.
+We have used two social networking service providers i.e., Gmail and Facebook.
 
-***Screenshot of Hello world app in amulator:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab1.PNG)
+**Created Gmail ClientID and API Key**
+Providing the screenshot for the above action:
 
-***Screenshot of Hello world app in menu:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab2.PNG)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/oAuthClient.PNG)
 
-**Task2:Creation of Github account Repository**
+**Created Facebook AppID**
+Providing the screenshot for the above action:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/FacebookAppID.PNG)
 
-Please find the URL for Github repository for your reference:
-https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments
+**Redirecting the URL to http://localhost:3000**
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Facebook%20authuntication.PNG)
 
-**Task3: Create 3 iterations, at least 5 tasks and show analytics graphs in Zenhub:**
+By using the above two services we created our front login page as below:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Front%20GUI.PNG)
 
-***Issues Created in Zenhub account:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Issues.png)
-***Issues in Dashboard***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/IssuesDashboard.png)
-***Creation of Milestones:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Milestones.png)
-***Burndown graphs***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Burndowngraph.png)
+Error display when invalid username or password is entered:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/login%20error.PNG)
 
-**Task4:WikiPage Creation**
+**Registration process:**
 
-Please find the wiki page links for your reference:
-https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/wiki/Lab1-Assignment-Submission-of-Team2-2
+Provided the registration option:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Registration%20Page.PNG)
 
-**Task5:UML Class diagram for Bank ATM.**
+For succesful registration:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Successfull%20registration.PNG)
 
-Screenshot of the UML class diagram of Bank ATM created using Creatly Tool.
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/ATM_Team2-2.png)
+For invalid details during registration:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Registration%20Error.PNG)
 
-**Responsibilities**
-Team member1: 50% of the code
-Team member2: 50% of the code
+**Task1b: Storage**
+To create local storage using HTML5 to store login/register details of users.
+
+Screenshot for the local storage creation using HTML5.
+
+**Task2:Home Page**
+To create a Mashup page using any of the web services listed in the reference list and at least one of the service should be from knowledge services.
+
+We have used Google knowledge graph search API and Ingredient search and hence achieved the task 2
+
+Screenshots of the mashup application which is created using the above two APIS are:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Home%20page.PNG)
+
+Searching about a value entered by using Google Knowledge graph search API service. We have searched for UMKC and the results are displayed as below:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/UMKC%20search.PNG)
+
+Searching about an ingredient calories by using Ingredient search API. We have entered 1 large tomato and searched for it's calories details.
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Ingrediant%20Search.PNG)
+
+**Task3:About and Contact Pages**
+To create About page and Contact Page
+
+Created About Page and briefly described about our project idea in the about page:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/About%20page.PNG)
+
+Created Contact page and displayed team members contact details:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Contact%20page.PNG)
+
+
+**Task4:User Interface**
+
+Used CSS3 for bringing aesthetic look for the designed page:
+
+
+**Task5:Quality Check.**
+To use JSLint Tool for checking JavaScript code Quality.
+
+Team member1:
+Task1: Achieved the creation of Login and Register Pages.
+Task3: Created About and Contact Pages.
+Team member2:
+Task2: Created Mashup page by using two of the provided API services.
+Task4: Created User Interface by using CSS3.
+Task5: Code Quality check using JSLintTool.
 
 **Please find the Wiki link of Team member2:**
 https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-1
 
 **References:**
-https://developer.android.com/training/basics/firstapp/creating-project.html
+
 
