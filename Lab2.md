@@ -43,6 +43,9 @@ Providing the screenshot for the above action:
 By using the above two services we created our front login page as below: 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Front%20GUI.PNG)
 
+Gmail Login:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/gmail%20oAuth.PNG)
+
 Error display when invalid username or password is entered:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/login%20error.PNG)
 
@@ -113,8 +116,7 @@ Task4: Created User Interface by using CSS3.
 Task5: Code Quality check using JSLintTool.
 
 **Please find the Wiki link of Team member2:**
-https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-1
-
+https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-2
 **References:**
 https://www.w3schools.com 
 https://www.youtube.com/watch?v=M1CXN2DVxqY&t=1657s
