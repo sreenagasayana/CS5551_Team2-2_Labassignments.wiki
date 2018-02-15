@@ -33,14 +33,14 @@ Providing the screenshot for the above action:
 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/oAuthClient.PNG)
 
-**Created Facebook AppID**                                         
+**Created Facebook AppID**                                                                                 
 Providing the screenshot for the above action:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/FacebookAppID.PNG)
 
-**Redirecting the URL to http://localhost:3000**
+**Redirecting the URL to http://localhost:3000**                              
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Facebook%20authuntication.PNG)
 
-By using the above two services we created our front login page as below:
+By using the above two services we created our front login page as below: 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Front%20GUI.PNG)
 
 Error display when invalid username or password is entered:
@@ -71,7 +71,7 @@ We have used Google knowledge graph search API and Ingredient search and hence a
 Screenshots of the mashup application which is created using the above two APIS are:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Home%20page.PNG)
 
-Searching about a value entered by using Google Knowledge graph search API service. We have searched for UMKC and the results are displayed as below:
+Searching about a value entered, by using Google Knowledge graph search API service. We have searched for UMKC and the results are displayed as below:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/UMKC%20search.PNG)
 
 Searching about an ingredient calories by using Ingredient search API. We have entered 1 large tomato and searched for it's calories details.
@@ -98,7 +98,7 @@ Used CSS3 for bringing aesthetic look for the designed page:
 To use JSLint Tool for checking JavaScript code Quality.
 
 JSLint for App.js
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/ Lab2/Documentation/JSlint1.PNG)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/JSlint1.PNG)
 
 JSLint for Appcontroller.js:[Here](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/JSlint2.PNG)
 
