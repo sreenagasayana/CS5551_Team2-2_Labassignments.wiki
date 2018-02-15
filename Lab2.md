@@ -46,6 +46,9 @@ By using the above two services we created our front login page as below:
 Gmail Login:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/gmail%20oAuth.PNG)
 
+Facebook Login:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/Facebook%20login.PNG)
+
 Error display when invalid username or password is entered:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/login%20error.PNG)
 
@@ -65,6 +68,8 @@ To create local storage using HTML5 to store login/register details of users.
 
 Screenshot for the local storage creation using HTML5.
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/local%20storage%20F12.PNG)
+
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/local%20storage.PNG)
 
 **Task2:Home Page**
 To create a Mashup page using any of the web services listed in the reference list and at least one of the service should be from knowledge services.
