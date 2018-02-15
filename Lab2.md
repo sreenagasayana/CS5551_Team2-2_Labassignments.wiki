@@ -28,7 +28,7 @@ This Repository is created for Lab Assignment submission of Team2-2
 To create Login to the application using social login by using any of the OAuth 2.0 Service from Social Networking Service Providers.
 We have used two social networking service providers i.e., Gmail and Facebook.
 
-**Created Gmail ClientID and API Key**
+**Created Gmail ClientID and API Key**                                                    
 Providing the screenshot for the above action:
 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/oAuthClient.PNG)
