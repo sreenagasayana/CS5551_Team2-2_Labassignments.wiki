@@ -33,7 +33,7 @@ Providing the screenshot for the above action:
 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/oAuthClient.PNG)
 
-**Created Facebook AppID**
+**Created Facebook AppID**                                         
 Providing the screenshot for the above action:
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab2/Documentation/FacebookAppID.PNG)
 
