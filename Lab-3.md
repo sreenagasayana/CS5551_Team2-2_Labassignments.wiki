@@ -63,5 +63,7 @@ Team member2: Worked on Requirements 1,3,4
 
 **Please find the Wiki link of Team member2:**                                                                  
 
+https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-3
 
 **References:**    
+https://www.youtube.com/watch?v=VFS-wfz9Nb4
