@@ -39,6 +39,10 @@ Achieved the above requirement and screenshot is provided for the same
 **Requirement 2:**                                                                                                                                                                        
 OAuth Login: As part of login activity implemented the OAuth 2.0 service provided by the Social Network Service provider. We have implemented Facebook login.
 
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab%203/documentation/Screen%20Shot%202018-02-28%20at%2011.46.06%20PM.png)
+
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab%203/documentation/Screen%20Shot%202018-03-01%20at%2012.09.34%20AM.png)     
+
 **Requirement 3**                                                                    
 Used Google Watson Visual API and achieved camera and visual recognition activity.           
 Created a google watson key and used it for google visual API.           
@@ -52,10 +56,13 @@ Storage: Used Firebase Real time storage services for storing the registered dat
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab%203/documentation/Screen%20Shot%202018-02-28%20at%208.10.35%20PM.png)      
 
 **Requirement 5**                                                                    
-Features: Used camera (any of the smart phone hardware features)              
+Features: Used camera (any of the smart phone hardware features)             
+ 
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab%203/documentation/Screen%20Shot%202018-03-01%20at%2012.08.03%20AM.png)
 
 **Requirement 6**                                                                    
 User Interface: Designed UI with good UI practices and transitions between two activities.
+
 
 **Responsibilities**                                                                                     
 Team member1: Worked on Requirements 2,5,6
