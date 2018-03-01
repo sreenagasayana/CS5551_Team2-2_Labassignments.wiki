@@ -65,7 +65,7 @@ User Interface: Designed UI with good UI practices and transitions between two a
 
 
 **Responsibilities**                                                                                     
-Team member1: Worked on Requirements 2,5,6
+Team member1: Worked on Requirements 2,5,6                                   
 Team member2: Worked on Requirements 1,3,4
 
 **Please find the Wiki link of Team member2:**                                                                  
