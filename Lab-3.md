@@ -39,7 +39,6 @@ Achieved the above requirement and screenshot is provided for the same
 **Requirement 2:**                                                                                                                                                                        
 OAuth Login: As part of login activity implemented the OAuth 2.0 service provided by the Social Network Service provider. We have implemented Facebook login.
 
-
 **Requirement 3**                                                                    
 Used Google Watson Visual API and achieved camera and visual recognition activity.           
 Created a google watson key and used it for google visual API.           
