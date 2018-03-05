@@ -50,6 +50,7 @@ Created a google watson key and used it for google visual API.
 **API Key:** .         
 "f30628ac2249ccf0e3e7dde7e8755deb67aa330a"   
 
+
 **Requirement 4**                                                                    
 Storage: Used Firebase Real time storage services for storing the registered data of a user
 
@@ -62,15 +63,11 @@ Features: Used camera (any of the smart phone hardware features)
 
 **Requirement 6**                                                                    
 User Interface: Designed UI with good UI practices and transitions between two activities.
-
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab3/documentation/Screen%20Shot%202018-03-04%20at%2011.36.39%20PM.png)
 
 **Responsibilities**                                                                                     
-Team member1: Worked on Requirements 2,5,6                                   
-Team member2: Worked on Requirements 1,3,4
-
-**Please find the Wiki link of Team member2:**                                                                  
-
-https://github.com/harimanasag/CS551_Team2-2_labassignments/wiki/Lab-3
+Team member1: Worked on Requirements 1,3,4                                  
+Team member2: Worked on Requirements 2,5,6
 
 **References:**    
 https://www.youtube.com/watch?v=VFS-wfz9Nb4
