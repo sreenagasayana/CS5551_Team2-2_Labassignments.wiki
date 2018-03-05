@@ -69,5 +69,7 @@ User Interface: Designed UI with good UI practices and transitions between two a
 Team member1: Worked on Requirements 1,3,4                                  
 Team member2: Worked on Requirements 2,5,6
 
-**References:**    
+**References:**                                      
 https://www.youtube.com/watch?v=VFS-wfz9Nb4
+https://www.youtube.com/watch?v=VT9GjjlMHOo
+Creation of watson API : In class programming
