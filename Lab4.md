@@ -53,6 +53,12 @@ Prepared unit test plan for performing unit testing on the application.
 
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab4/Documentation/jasmine.PNG)
 
+Testcases:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab4/Documentation/Screen%20Shot%202018-03-14%20at%2010.25.58%20PM.png)
+
+Testresults:
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab4/Documentation/Screen%20Shot%202018-03-14%20at%2010.26.10%20PM.png)     
+
 **Requirement 4**                                                                    
 Plugin: Used one Cordova plugin related to our project i.e.,camera      
 
