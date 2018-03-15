@@ -73,10 +73,11 @@ Deployment: Deployed the application to your android device/ ionic Lab
 ![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab4/Documentation/Registration.PNG)
 
 **Responsibilities**                                                                                     
-Team member1: Worked on Requirements 1,3,4
-Team member2: Worked on Requirements 2,5,6,7.
+Team member1: Worked on Requirements 1,3,4           
+Team member2: Worked on Requirements 2,5,6,7                     
+                                                               
 
-**Please find the Wiki link of Team member2:**                                                                  
-
-
-**References:**    
+**References:**   
+ICP 6     
+ICP 7        
+ICP 8           
