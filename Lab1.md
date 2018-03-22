@@ -29,10 +29,10 @@ Installed android studio and created the hello world app and the screenshots of 
 Source code is available in source folder
 
 ***Screenshot of Hello world app in amulator:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab1.PNG)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/Helloworldlab1.PNG)
 
 ***Screenshot of Hello world app in menu:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Helloworldlab2.PNG)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/Helloworldlab2.PNG)
 
 **Task2:Creation of Github account Repository**
 
@@ -42,13 +42,13 @@ https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments
 **Task3: Create 3 iterations, at least 5 tasks and show analytics graphs in Zenhub:**
 
 ***Issues Created in Zenhub account:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Issues.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/Issues.png)
 ***Issues in Dashboard***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/IssuesDashboard.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/IssuesDashboard.png)
 ***Creation of Milestones:***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Milestones.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/Milestones.png)
 ***Burndown graphs***
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/Burndowngraph.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/Burndowngraph.png)
 
 **Task4:WikiPage Creation**
 
@@ -58,7 +58,7 @@ https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/wiki/Lab1-Assign
 **Task5:UML Class diagram for Bank ATM.**
 
 Screenshot of the UML class diagram of Bank ATM created using Creatly Tool.
-![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Documentation/ATM_Team2-2.png)
+![](https://github.com/sreenagasayana/CS5551_Team2-2_Labassignments/blob/master/Lab1/Documentation/ATM_Team2-2.png)
 
 **Responsibilities**
 Team member1: 50% of the code
